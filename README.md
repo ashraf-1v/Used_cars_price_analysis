@@ -84,10 +84,10 @@ Used_cars_price_analysis/
 │
 ├── car_prices.csv                      # Dataset
 ├── car_analysis_final.ipynb            # Main analysis notebook
-├── Project_Documentation.docx          # Comprehensive documentation
+├── Documentation.pdf                  # Comprehensive documentation
 ├── requirements.txt                    # Python dependencies
 ├── README.md                           # This file
-└── متطلبات_المشروع_النهائي_ML_م_أيمن_الطينة.pdf  # Project requirements
+
 ```
 
 ---
@@ -266,7 +266,7 @@ Requirements met:
 ##  Acknowledgments
 
 - Course: Machine Learning - Practical
-- Instructor: م/ أيمن الطينة
+- Instructor: eng Aymen Altinah
 - Dataset: Used car auction data
 
 ---
